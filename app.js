@@ -59,15 +59,15 @@ function withdraw() {
   }
 
   if (remaining !== 0) {
-    resultDiv.innerHTML = "Cannot dispense the exact amount with available denominations.";
+    result.innerHTML = "Cannot dispense the exact amount with available denominations.";
     return;
   }
 
   for (var i = 0; i < denominations.length; i++) {
     var d = denominations[i];
-    resultDiv.innerHTML += d + ": " + notes[d] + "<br>";
+    result.innerHTML += d + ": " + notes[d] + "<br>";
     totalNotes += notes[d];
   }
 
-  resultDiv.innerHTML += "<strong>Total notes: " + totalNotes + "</strong>";
+  result.innerHTML += "<strong>Total notes: " + totalNotes + "</strong>";
 }
